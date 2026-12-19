@@ -1,0 +1,65 @@
+{
+  "test_dogrulugu": 1.0,
+  "makro_f1": 1.0,
+  "ornek_sayisi": {
+    "toplam": 3000,
+    "egitim": 2100,
+    "egitim_cogaltilmis": 8400,
+    "dogrulama": 450,
+    "test": 450
+  },
+  "sinif_basina": {
+    "avuc": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "destek": 60
+    },
+    "basparmak_asagi": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "destek": 90
+    },
+    "basparmak_yukari": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "destek": 60
+    },
+    "isaret_sag": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "destek": 60
+    },
+    "isaret_sol": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "destek": 60
+    },
+    "yumruk": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "destek": 60
+    },
+    "zafer": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "destek": 60
+    }
+  },
+  "epok": 79,
+  "egitim_suresi_sn": 18.9,
+  "tflite_test_dogrulugu": 1.0,
+  "tflite_boyut_kb": 27.9,
+  "tahmin_gecikmesi": {
+    "keras_tf_function_ms": 0.352,
+    "tflite_ms": 0.003
+  },
+  "ozellik_sayisi": 83,
+  "parametre_sayisi": 21831
+}
